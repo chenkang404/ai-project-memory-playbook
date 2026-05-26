@@ -11,8 +11,16 @@
 - `AGENTS.md`
 - `project_context/conventions.md`
 - `project_context/session_notes.md`
+- `project_context/codex_sessions.md`
 - `project_context/topics_index.md`
 - `project_context/topics/`
+
+## Session Registry Rule Should Define
+
+- where recorded Codex sessions live
+- which fields to record, including session ID, date, topic, status, summary, and related files
+- that new sessions should show recorded recent or active sessions before starting other work
+- that Codex should not guess which session the user wants to resume
 
 ## Required Behavioral Rule
 
